@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_sections_awards_archives",
+  "info": {
+    "displayName": "Awards Archive",
+    "icon": "award",
+    "description": "Year-by-year awards archive"
+  },
+  "options": {},
+  "attributes": {
+    "index_label": {
+      "type": "string"
+    },
+    "years": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.award-year"
+    }
+  }
+}

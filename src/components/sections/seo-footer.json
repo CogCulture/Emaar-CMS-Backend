@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_sections_seo_footers",
+  "info": {
+    "displayName": "SEO Footer",
+    "icon": "search",
+    "description": "Collapsible block below the site footer: FAQs, keyword link groups and long-form copy. Add it per page so each page carries its own keywords."
+  },
+  "options": {},
+  "attributes": {
+    "collapsible": {
+      "type": "boolean",
+      "default": true
+    },
+    "open_by_default": {
+      "type": "boolean",
+      "default": false
+    },
+    "open_label": {
+      "type": "string"
+    },
+    "close_label": {
+      "type": "string"
+    },
+    "faq_title": {
+      "type": "string"
+    },
+    "faqs": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.seo-faq-item"
+    },
+    "link_groups": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.seo-link-group"
+    },
+    "body": {
+      "type": "richtext"
+    }
+  }
+}

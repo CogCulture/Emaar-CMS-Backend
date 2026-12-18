@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_elements_document_subgroups",
+  "info": {
+    "displayName": "Document Subgroup",
+    "icon": "folder"
+  },
+  "options": {},
+  "attributes": {
+    "subgroup_id": { "type": "string" },
+    "title": { "type": "string" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.document-item"
+    }
+  }
+}

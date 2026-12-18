@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_elements_cookie_configs",
+  "info": {
+    "displayName": "Cookie & Privacy Config",
+    "icon": "shield",
+    "description": "Cookie consent banner and Cookie Preferences modal text, links and toggles"
+  },
+  "options": {},
+  "attributes": {
+    "banner_aria_label": { "type": "string" },
+    "banner_message_prefix": { "type": "string" },
+    "banner_privacy_label": { "type": "string" },
+    "banner_privacy_href": { "type": "string" },
+    "banner_message_suffix": { "type": "string" },
+    "accept_label": { "type": "string" },
+    "more_info_label": { "type": "string" },
+    "more_info_href": { "type": "string" },
+    "trigger_label": { "type": "string" },
+    "sitemap_label": { "type": "string" },
+    "sitemap_href": { "type": "string" },
+    "modal_eyebrow": { "type": "string" },
+    "modal_title": { "type": "string" },
+    "modal_intro": { "type": "text" },
+    "close_label": { "type": "string" },
+    "essential_title": { "type": "string" },
+    "essential_text": { "type": "text" },
+    "essential_badge": { "type": "string" },
+    "analytics_title": { "type": "string" },
+    "analytics_text": { "type": "text" },
+    "marketing_title": { "type": "string" },
+    "marketing_text": { "type": "text" },
+    "reject_label": { "type": "string" },
+    "save_label": { "type": "string" },
+    "storage_error": { "type": "string" },
+    "full_policy_label": { "type": "string" },
+    "full_policy_href": { "type": "string" }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_elements_social_buttons",
+  "info": {
+    "displayName": "Social Button",
+    "icon": "share"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "enumeration",
+      "enum": [
+        "facebook",
+        "youtube",
+        "instagram",
+        "linkedin",
+        "whatsapp",
+        "phone",
+        "x",
+        "mail",
+        "website"
+      ],
+      "default": "instagram"
+    },
+    "label": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "icon_media": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

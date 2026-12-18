@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_sections_featured_awards",
+  "info": {
+    "displayName": "Featured Awards",
+    "icon": "award",
+    "description": "Home page featured awards with recognition list"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "kicker": {
+      "type": "string"
+    },
+    "cta_label": {
+      "type": "string"
+    },
+    "cta_href": {
+      "type": "string"
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.award-item"
+    }
+  }
+}

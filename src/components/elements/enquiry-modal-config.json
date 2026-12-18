@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_elements_enquiry_modal_configs",
+  "info": {
+    "displayName": "Enquiry Modal Config",
+    "icon": "envelope",
+    "description": "Labels, placeholders, validation copy and country codes for the global Get in Touch modal"
+  },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string" },
+    "subtitle": { "type": "string" },
+    "close_label": { "type": "string" },
+    "name_label": { "type": "string" },
+    "name_placeholder": { "type": "string" },
+    "email_label": { "type": "string" },
+    "email_placeholder": { "type": "string" },
+    "phone_label": { "type": "string" },
+    "phone_placeholder": { "type": "string" },
+    "country_aria_label": { "type": "string" },
+    "default_country_code": { "type": "string" },
+    "keep_updated_label": { "type": "string" },
+    "consent_prefix": { "type": "string" },
+    "privacy_label": { "type": "string" },
+    "privacy_href": { "type": "string" },
+    "consent_suffix": { "type": "string" },
+    "submit_label": { "type": "string" },
+    "submitting_label": { "type": "string" },
+    "error_message": { "type": "string" },
+    "name_error": { "type": "string" },
+    "email_error": { "type": "string" },
+    "phone_error": { "type": "string" },
+    "thank_you_href": { "type": "string" },
+    "countries": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.filter-option"
+    }
+  }
+}

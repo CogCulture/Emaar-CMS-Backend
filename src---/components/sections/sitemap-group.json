@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_sections_sitemap_groups",
+  "info": {
+    "displayName": "Sitemap Group",
+    "icon": "sitemap",
+    "description": "HTML Sitemap section heading and links"
+  },
+  "options": {},
+  "attributes": {
+    "group_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "links": {
+      "type": "json"
+    },
+    "link_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.crumb"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_sections_property_overviews",
+  "info": {
+    "displayName": "Property Overview",
+    "icon": "file-text",
+    "description": "Property project overview, lede, and key facts list"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "lede": {
+      "type": "text"
+    },
+    "price_label": {
+      "type": "string"
+    },
+    "price_from": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "property_type": {
+      "type": "string"
+    },
+    "category_label": { "type": "string" },
+    "type_label": { "type": "string" },
+    "key_facts_label": {
+      "type": "string"
+    },
+    "key_facts": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.property-fact"
+    }
+  }
+}

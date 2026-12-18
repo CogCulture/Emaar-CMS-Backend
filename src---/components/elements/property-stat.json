@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_elements_property_stats",
+  "info": {
+    "displayName": "Property Stat",
+    "icon": "clock"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "value": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "subtext": {
+      "type": "string"
+    }
+  }
+}

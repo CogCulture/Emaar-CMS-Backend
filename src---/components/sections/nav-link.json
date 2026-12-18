@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_sections_nav_links",
+  "info": {
+    "name": "Nav Link",
+    "displayName": "Dropdown Link",
+    "icon": "link",
+    "description": "A link in a navigation dropdown"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "sub": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

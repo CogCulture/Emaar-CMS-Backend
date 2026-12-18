@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_sections_page_mastheads",
+  "info": {
+    "displayName": "Page Masthead",
+    "icon": "heading",
+    "description": "Shared masthead with breadcrumb, title, lede, banner image, back link and actions"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "rail_label": {
+      "type": "string"
+    },
+    "lede": {
+      "type": "text"
+    },
+    "text": {
+      "type": "text"
+    },
+    "back_label": {
+      "type": "string"
+    },
+    "back_href": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "image_alt": {
+      "type": "string"
+    },
+    "breadcrumb": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.crumb"
+    },
+    "actions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "links.button-link"
+    }
+  }
+}

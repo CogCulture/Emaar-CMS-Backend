@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_sections_nav_columns",
+  "info": {
+    "name": "Nav Column",
+    "displayName": "Dropdown Column",
+    "icon": "layout",
+    "description": "A titled column in a navigation dropdown"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.nav-link"
+    }
+  }
+}

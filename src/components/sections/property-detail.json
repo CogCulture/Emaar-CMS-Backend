@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_sections_property_details",
+  "info": {
+    "displayName": "Property Detail",
+    "icon": "building",
+    "description": "Property hero banner, title, RERA disclaimers and hero buttons"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "kicker": {
+      "type": "string"
+    },
+    "eyebrow": {
+      "type": "string"
+    },
+    "lede": {
+      "type": "text"
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "mobile_hero_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.hero-button"
+    },
+    "disclaimer": {
+      "type": "text"
+    },
+    "rera_label": {
+      "type": "string"
+    }
+  }
+}

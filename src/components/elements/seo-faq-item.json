@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_elements_seo_faq_items",
+  "info": {
+    "displayName": "SEO FAQ Item",
+    "icon": "question",
+    "description": "One question and answer in the SEO footer."
+  },
+  "options": {},
+  "attributes": {
+    "question": { "type": "string" },
+    "answer": { "type": "text" }
+  }
+}

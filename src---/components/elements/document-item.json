@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_elements_document_items",
+  "info": {
+    "displayName": "Document Item",
+    "icon": "filePdf"
+  },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string" },
+    "href": { "type": "string" },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["files", "images"]
+    }
+  }
+}

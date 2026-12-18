@@ -1,0 +1,67 @@
+{
+  "collectionName": "components_sections_converse",
+  "info": {
+    "displayName": "Converse CTA",
+    "icon": "comments",
+    "description": "Call to action banner with background video and WhatsApp action"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "lede": {
+      "type": "text"
+    },
+    "converse_video": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "videos",
+        "files"
+      ]
+    },
+    "video_poster": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "video_url": {
+      "type": "string"
+    },
+    "cta_label": {
+      "type": "string"
+    },
+    "show_chat": {
+      "type": "boolean",
+      "default": true
+    },
+    "cta_link": {
+      "type": "string"
+    },
+    "speak_label": {
+      "type": "string"
+    },
+    "show_speak": {
+      "type": "boolean",
+      "default": true
+    },
+    "cta_icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "cta_external": {
+      "type": "boolean",
+      "default": true
+    },
+    "video_label": {
+      "type": "string"
+    }
+  }
+}

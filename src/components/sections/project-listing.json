@@ -1,0 +1,103 @@
+{
+  "collectionName": "components_sections_project_listings",
+  "info": {
+    "displayName": "Project Listing",
+    "icon": "grid",
+    "description": "Lists projects from the Project collection. Scope fields decide which projects are eligible; visitors filter within that scope."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "kicker": {
+      "type": "string"
+    },
+    "lede": {
+      "type": "text"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": ["any", "residential", "commercial"],
+      "default": "any",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["any", "ongoing", "completed"],
+      "default": "any",
+      "required": true
+    },
+    "launches_only": {
+      "type": "boolean",
+      "default": false
+    },
+    "city": {
+      "type": "string"
+    },
+    "price_band": {
+      "type": "enumeration",
+      "enum": ["any", "under-1", "cr-1-2", "cr-2-5", "cr-5-plus"],
+      "default": "any"
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": ["cards", "showcase"],
+      "default": "cards",
+      "required": true
+    },
+    "tabs": {
+      "type": "enumeration",
+      "enum": ["none", "launch", "status"],
+      "default": "none",
+      "required": true
+    },
+    "show_filters": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_stats": {
+      "type": "boolean",
+      "default": false
+    },
+    "show_breadcrumb": {
+      "type": "boolean",
+      "default": false
+    },
+    "sort": {
+      "type": "enumeration",
+      "enum": ["default", "ongoing-first", "launch-order", "newest"],
+      "default": "default"
+    },
+    "home_label": { "type": "string" },
+    "breadcrumb_label": { "type": "string" },
+    "tab_all_label": { "type": "string" },
+    "tab_new_label": { "type": "string" },
+    "tab_available_label": { "type": "string" },
+    "tab_ongoing_label": { "type": "string" },
+    "tab_completed_label": { "type": "string" },
+    "stat_new_label": { "type": "string" },
+    "stat_available_label": { "type": "string" },
+    "stat_total_label": { "type": "string" },
+    "stat_total_filtered_label": { "type": "string" },
+    "filter_type_label": { "type": "string" },
+    "filter_city_label": { "type": "string" },
+    "filter_price_label": { "type": "string" },
+    "filter_any_label": { "type": "string" },
+    "filter_reset_label": { "type": "string" },
+    "filter_empty_label": { "type": "string" },
+    "filter_aria_label": { "type": "string" },
+    "residential_label": { "type": "string" },
+    "commercial_label": { "type": "string" },
+    "available_label": { "type": "string" },
+    "sold_out_label": { "type": "string" },
+    "showcase_label": { "type": "string" },
+    "grid_label": { "type": "string" },
+    "explore_label": { "type": "string" },
+    "register_label": { "type": "string" },
+    "register_href": { "type": "string" },
+    "see_more_label": { "type": "string" },
+    "see_less_label": { "type": "string" },
+    "empty_label": { "type": "string" }
+  }
+}

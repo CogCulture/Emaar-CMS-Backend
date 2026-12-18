@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_elements_dock_items",
+  "info": {
+    "displayName": "Mobile Dock Item",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "key": {
+      "type": "enumeration",
+      "enum": ["home", "launches", "communities", "enquire", "more"]
+    },
+    "label": { "type": "string" },
+    "item_type": {
+      "type": "enumeration",
+      "enum": ["link", "enquire", "more"],
+      "default": "link"
+    },
+    "href": { "type": "string" }
+  }
+}

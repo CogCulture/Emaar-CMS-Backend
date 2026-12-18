@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "press_releases",
+  "info": {
+    "singularName": "press-release",
+    "pluralName": "press-releases",
+    "displayName": "Press Release",
+    "description": "Press release articles, body copy, Boilerplate and media contacts"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "string", "required": true, "unique": true },
+    "date": { "type": "string" },
+    "category": { "type": "string", "default": "Press Release" },
+    "subtitle": { "type": "text" },
+    "description": { "type": "text" },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "image_url": { "type": "string" },
+    "image_fit": {
+      "type": "enumeration",
+      "enum": ["cover", "contain"],
+      "default": "cover"
+    },
+    "paragraphs": { "type": "text" },
+    "about": { "type": "text" },
+    "about_label": { "type": "string", "default": "About Emaar India" },
+    "contacts_label": { "type": "string", "default": "For more information" },
+    "back_label": { "type": "string", "default": "Back to listings" },
+    "back_href": { "type": "string", "default": "/media" },
+    "contacts": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.press-contact-group"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

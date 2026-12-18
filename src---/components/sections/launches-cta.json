@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_sections_launches_ctas",
+  "info": {
+    "displayName": "Launches Register CTA",
+    "icon": "bullhorn",
+    "description": "Latest Launches register band buttons and card button labels"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "primary_label": {
+      "type": "string"
+    },
+    "primary_href": {
+      "type": "string"
+    },
+    "secondary_label": {
+      "type": "string"
+    },
+    "secondary_href": {
+      "type": "string"
+    },
+    "card_register_label": {
+      "type": "string"
+    },
+    "card_register_href": {
+      "type": "string"
+    },
+    "card_explore_label": {
+      "type": "string"
+    },
+    "tab_all_label": { "type": "string" },
+    "tab_new_label": { "type": "string" },
+    "tab_available_label": { "type": "string" },
+    "stat_new_label": { "type": "string" },
+    "stat_available_label": { "type": "string" },
+    "stat_total_label": { "type": "string" },
+    "see_more_label": { "type": "string" },
+    "see_less_label": { "type": "string" },
+    "empty_label": { "type": "string" }
+  }
+}

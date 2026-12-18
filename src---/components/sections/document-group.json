@@ -1,0 +1,57 @@
+{
+  "collectionName": "components_sections_document_groups",
+  "info": {
+    "displayName": "Document Group",
+    "icon": "folder",
+    "description": "Investor or compliance document section"
+  },
+  "options": {},
+  "attributes": {
+    "group_id": {
+      "type": "string"
+    },
+    "nav": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "index_label": {
+      "type": "string"
+    },
+    "page_size": {
+      "type": "integer"
+    },
+    "tabs": {
+      "type": "json"
+    },
+    "items": {
+      "type": "json"
+    },
+    "sections": {
+      "type": "json"
+    },
+    "doc_tabs": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.document-tab"
+    },
+    "doc_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.document-item"
+    },
+    "doc_subgroups": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.document-subgroup"
+    },
+    "prev_label": { "type": "string" },
+    "next_label": { "type": "string" },
+    "search_placeholder": { "type": "string" },
+    "empty_text": { "type": "string" }
+  }
+}

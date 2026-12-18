@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_elements_hero_buttons",
+  "info": {
+    "displayName": "Hero Button",
+    "icon": "link",
+    "description": "A button under the property title: opens the enquiry form, a link, or a file"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "action": {
+      "type": "enumeration",
+      "enum": ["enquiry_form", "link", "file"],
+      "default": "link",
+      "required": true
+    },
+    "link": {
+      "type": "string"
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["files", "images", "videos"]
+    },
+    "style": {
+      "type": "enumeration",
+      "enum": ["primary", "secondary"],
+      "default": "secondary"
+    },
+    "new_tab": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_sections_page_bodies",
+  "info": {
+    "displayName": "Page Body",
+    "icon": "align-left",
+    "description": "Intro and paragraphs separated by blank lines"
+  },
+  "options": {},
+  "attributes": {
+    "intro": {
+      "type": "text"
+    },
+    "paragraphs": {
+      "type": "text"
+    }
+  }
+}

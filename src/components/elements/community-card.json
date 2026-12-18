@@ -1,0 +1,92 @@
+{
+  "collectionName": "components_elements_community_cards",
+  "info": {
+    "displayName": "Community Card",
+    "icon": "home",
+    "description": "Signature community card with image, video and details"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "eyebrow": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "blurb": {
+      "type": "text"
+    },
+    "image_1": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "description": "Large first image in the community collage."
+    },
+    "image_2": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "description": "Second image in the community collage."
+    },
+    "image_3": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "description": "Third image in the community collage."
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "description": "Legacy fallback image. Use image_1, image_2 and image_3 for the collage."
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "description": "Legacy gallery fallback. Use the individual collage image fields to edit each slot."
+    },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "videos"
+      ],
+      "description": "Video shown in the community collage."
+    },
+    "video_poster": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "description": "Preview image shown before the collage video plays."
+    }
+  }
+}

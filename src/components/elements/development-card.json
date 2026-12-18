@@ -1,0 +1,48 @@
+{
+  "collectionName": "components_elements_development_cards",
+  "info": {
+    "displayName": "Development Card",
+    "icon": "building",
+    "description": "Card item for developments and projects rail"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "config": {
+      "type": "string"
+    },
+    "price_label": {
+      "type": "string",
+      "default": "Starting From"
+    },
+    "currency": {
+      "type": "string",
+      "default": "₹"
+    },
+    "price_from": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}
